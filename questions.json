@@ -1,0 +1,503 @@
+[
+  {
+    "question": "Film nanokomposit pada kemasan pangan umumnya dibuat menggunakan tiga metode utama. Metode yang TIDAK termasuk metode pembuatan film nanokomposit adalah....",
+    "options": [
+      "Solution technique",
+      "In-situ polymerization",
+      "Melt compounding",
+      "Freeze drying"
+    ],
+    "answer": "Freeze drying"
+  },
+  {
+    "question": "Pada metode solution technique, tahap awal yang paling penting sebelum pembentukan film adalah....",
+    "options": [
+      "Peleburan polimer pada suhu tinggi",
+      "Dispersi polimer dan nanofiller ke dalam pelarut",
+      "Kalsinasi nanofiller",
+      "Injeksi gas nitrogen ke dalam polimer"
+    ],
+    "answer": "Dispersi polimer dan nanofiller ke dalam pelarut"
+  },
+  {
+    "question": "Keunggulan utama metode solution technique dibandingkan metode lain adalah....",
+    "options": [
+      "Tidak memerlukan pelarut",
+      "Memudahkan dispersi nanofiller secara lebih homogen",
+      "Selalu menghasilkan film paling tebal",
+      "Hanya dapat digunakan pada polimer sintetis"
+    ],
+    "answer": "Memudahkan dispersi nanofiller secara lebih homogen"
+  },
+  {
+    "question": "Pada metode in-situ polymerization, nanopartikel dicampurkan ketika....",
+    "options": [
+      "Polimer telah sepenuhnya mengeras",
+      "Monomer sedang mengalami proses polimerisasi",
+      "Film telah selesai dicetak",
+      "Nanopartikel telah dikalsinasi"
+    ],
+    "answer": "Monomer sedang mengalami proses polimerisasi"
+  },
+  {
+    "question": "Tujuan utama penambahan nanofiller selama proses in-situ polymerization adalah....",
+    "options": [
+      "Mempercepat degradasi polimer",
+      "Meningkatkan interaksi antara matriks polimer dan nanofiller",
+      "Mengurangi jumlah monomer",
+      "Menghilangkan kebutuhan pelarut"
+    ],
+    "answer": "Meningkatkan interaksi antara matriks polimer dan nanofiller"
+  },
+  {
+    "question": "Metode melt compounding dilakukan dengan prinsip....",
+    "options": [
+      "Mencampurkan polimer cair dengan nanofiller melalui proses pelelehan",
+      "Mengeringkan larutan polimer pada suhu ruang",
+      "Mengendapkan nanopartikel menggunakan sentrifugasi",
+      "Melarutkan polimer dalam air tanpa pemanasan"
+    ],
+    "answer": "Mencampurkan polimer cair dengan nanofiller melalui proses pelelehan"
+  },
+  {
+    "question": "Salah satu keuntungan utama metode melt compounding dibandingkan solution technique adalah....",
+    "options": [
+      "Tidak memerlukan penggunaan pelarut",
+      "Menghasilkan nanopartikel baru",
+      "Selalu menghasilkan ukuran nanopartikel lebih kecil",
+      "Tidak memerlukan proses pencampuran"
+    ],
+    "answer": "Tidak memerlukan penggunaan pelarut"
+  },
+  {
+    "question": "Seorang peneliti ingin membuat film kemasan menggunakan polimer termoplastik dalam skala industri tanpa menggunakan pelarut organik. Metode yang paling sesuai adalah....",
+    "options": [
+      "Solution technique",
+      "Freeze casting",
+      "Melt compounding",
+      "Sol-gel"
+    ],
+    "answer": "Melt compounding"
+  },
+  {
+    "question": "Keberhasilan pembuatan film nanokomposit sangat dipengaruhi oleh....",
+    "options": [
+      "Homogenitas dispersi nanofiller di dalam matriks polimer",
+      "Warna nanofiller yang digunakan",
+      "Ketebalan wadah pencampur",
+      "Jenis kaca laboratorium yang digunakan"
+    ],
+    "answer": "Homogenitas dispersi nanofiller di dalam matriks polimer"
+  },
+  {
+    "question": "Apabila nanofiller tidak terdispersi secara merata selama proses pembuatan film nanokomposit, maka dampak yang paling mungkin terjadi adalah....",
+    "options": [
+      "Sifat mekanik dan barrier film menjadi kurang optimal",
+      "Film menjadi selalu transparan",
+      "Ukuran nanopartikel mengecil secara otomatis",
+      "Polimer berubah menjadi monomer"
+    ],
+    "answer": "Sifat mekanik dan barrier film menjadi kurang optimal"
+  },
+  {
+    "question": "Salah satu nanofiller yang paling banyak digunakan dalam polymer nanocomposite karena biaya relatif rendah, efektif, dan stabil adalah....",
+    "options": [
+      "Carbon black",
+      "Montmorillonite clay",
+      "Silika mikron",
+      "Kalsium karbonat"
+    ],
+    "answer": "Montmorillonite clay"
+  },
+  {
+    "question": "Menurut materi, jumlah penambahan clay nanopartikel ke dalam matriks polimer umumnya berada pada kisaran....",
+    "options": [
+      "0,01–0,1% (wt)",
+      "1–7% (wt)",
+      "10–20% (wt)",
+      "25–40% (wt)"
+    ],
+    "answer": "1–7% (wt)"
+  },
+  {
+    "question": "Tujuan utama penambahan clay nanopartikel ke dalam matriks polimer adalah....",
+    "options": [
+      "Meningkatkan ukuran pori film",
+      "Meningkatkan sifat barrier dan mekanik film",
+      "Mempercepat degradasi polimer",
+      "Mengurangi ketebalan nanopartikel"
+    ],
+    "answer": "Meningkatkan sifat barrier dan mekanik film"
+  },
+  {
+    "question": "Istilah 'tactoid' pada nanokomposit clay mengacu pada kondisi ketika....",
+    "options": [
+      "Seluruh lapisan clay terdispersi sempurna",
+      "Lapisan clay masih menggumpal menjadi satu kesatuan",
+      "Clay larut sempurna dalam polimer",
+      "Clay berubah menjadi nanopartikel logam"
+    ],
+    "answer": "Lapisan clay masih menggumpal menjadi satu kesatuan"
+  },
+  {
+    "question": "Pada struktur intercalated, kondisi yang terjadi adalah....",
+    "options": [
+      "Lapisan clay tetap rapat tanpa masuknya polimer",
+      "Rantai polimer masuk di antara lapisan clay sehingga jaraknya meningkat",
+      "Clay berubah menjadi serat nano",
+      "Seluruh lapisan clay terpisah sempurna satu sama lain"
+    ],
+    "answer": "Rantai polimer masuk di antara lapisan clay sehingga jaraknya meningkat"
+  },
+  {
+    "question": "Struktur exfoliated merupakan struktur nanokomposit yang diharapkan karena....",
+    "options": [
+      "Lapisan clay terpisah dan terdispersi merata dalam matriks polimer",
+      "Seluruh clay menggumpal membentuk agregat",
+      "Clay mengendap di dasar polimer",
+      "Polimer berubah menjadi monomer"
+    ],
+    "answer": "Lapisan clay terpisah dan terdispersi merata dalam matriks polimer"
+  },
+  {
+    "question": "Surface treatment pada montmorillonite dilakukan terutama untuk....",
+    "options": [
+      "Menambah ukuran partikel clay",
+      "Mengurangi gaya tarik antarpartikel sehingga dispersi menjadi lebih baik",
+      "Mengubah clay menjadi logam",
+      "Menghilangkan seluruh gugus hidroksil"
+    ],
+    "answer": "Mengurangi gaya tarik antarpartikel sehingga dispersi menjadi lebih baik"
+  },
+  {
+    "question": "Suatu film nanokomposit menunjukkan nanoclay yang tersebar merata tanpa adanya agregasi. Struktur yang paling mungkin terbentuk adalah....",
+    "options": [
+      "Tactoid",
+      "Intercalated",
+      "Exfoliated",
+      "Agglomerated"
+    ],
+    "answer": "Exfoliated"
+  },
+  {
+    "question": "Mengapa struktur exfoliated memberikan performa yang lebih baik dibandingkan tactoid pada film nanokomposit?",
+    "options": [
+      "Karena jumlah clay menjadi lebih sedikit",
+      "Karena luas kontak antara nanoclay dan matriks polimer menjadi lebih besar",
+      "Karena ukuran polimer menjadi lebih kecil",
+      "Karena polimer berubah menjadi kristal"
+    ],
+    "answer": "Karena luas kontak antara nanoclay dan matriks polimer menjadi lebih besar"
+  },
+  {
+    "question": "Seorang peneliti memperoleh film dengan sifat barrier yang rendah akibat nanoclay masih membentuk agregat besar. Strategi yang paling tepat untuk memperbaiki kondisi tersebut adalah....",
+    "options": [
+      "Meningkatkan proses dispersi hingga terbentuk struktur exfoliated",
+      "Mengurangi seluruh kandungan polimer",
+      "Mengganti clay dengan mikropartikel",
+      "Menambahkan lebih banyak udara saat pencampuran"
+    ],
+    "answer": "Meningkatkan proses dispersi hingga terbentuk struktur exfoliated"
+  },
+
+  {
+    "question": "Tujuan utama peningkatan sifat barrier pada film nanokomposit adalah....",
+    "options": [
+      "Meningkatkan laju difusi gas ke dalam kemasan",
+      "Menghambat perpindahan gas, uap air, aroma, dan sinar UV",
+      "Mempercepat respirasi produk pangan",
+      "Meningkatkan porositas film"
+    ],
+    "answer": "Menghambat perpindahan gas, uap air, aroma, dan sinar UV"
+  },
+  {
+    "question": "Penambahan nanofiller dapat meningkatkan sifat barrier karena nanofiller membentuk....",
+    "options": [
+      "Saluran lurus yang mempercepat difusi gas",
+      "Jalur difusi yang berliku (tortuous pathway)",
+      "Rongga udara berukuran nano",
+      "Lapisan gas pelindung di dalam polimer"
+    ],
+    "answer": "Jalur difusi yang berliku (tortuous pathway)"
+  },
+  {
+    "question": "Mekanisme utama peningkatan sifat barrier akibat adanya tortuous pathway adalah....",
+    "options": [
+      "Gas dapat melewati film dengan lebih cepat",
+      "Lintasan difusi gas menjadi lebih panjang sehingga permeabilitas menurun",
+      "Nanofiller menghasilkan oksigen tambahan",
+      "Polimer berubah menjadi material logam"
+    ],
+    "answer": "Lintasan difusi gas menjadi lebih panjang sehingga permeabilitas menurun"
+  },
+  {
+    "question": "Gas yang paling sering dijadikan parameter dalam evaluasi sifat barrier kemasan pangan adalah....",
+    "options": [
+      "Nitrogen dan hidrogen",
+      "Oksigen dan karbon dioksida",
+      "Helium dan neon",
+      "Argon dan xenon"
+    ],
+    "answer": "Oksigen dan karbon dioksida"
+  },
+  {
+    "question": "Selain terhadap gas, peningkatan sifat barrier pada kemasan nanokomposit juga ditujukan untuk menghambat perpindahan....",
+    "options": [
+      "Elektron bebas",
+      "Uap air, aroma, dan radiasi UV",
+      "Gelombang suara",
+      "Medan magnet"
+    ],
+    "answer": "Uap air, aroma, dan radiasi UV"
+  },
+  {
+    "question": "Seorang peneliti menemukan bahwa film kemasan masih memiliki permeabilitas oksigen yang tinggi meskipun telah ditambahkan nanoclay. Penyebab yang paling mungkin adalah....",
+    "options": [
+      "Nanoclay terdispersi dengan sangat homogen",
+      "Nanoclay mengalami aglomerasi sehingga jalur difusi tidak berubah secara signifikan",
+      "Film memiliki sifat mekanik yang terlalu tinggi",
+      "Nanoclay berubah menjadi polimer"
+    ],
+    "answer": "Nanoclay mengalami aglomerasi sehingga jalur difusi tidak berubah secara signifikan"
+  },
+  {
+    "question": "Peningkatan sifat mekanis pada film nanokomposit umumnya ditunjukkan oleh....",
+    "options": [
+      "Penurunan kekuatan tarik",
+      "Peningkatan kekuatan tarik dan kekakuan material",
+      "Peningkatan kelarutan film dalam air",
+      "Penurunan stabilitas termal"
+    ],
+    "answer": "Peningkatan kekuatan tarik dan kekakuan material"
+  },
+  {
+    "question": "Hubungan antara dispersi nanofiller dengan sifat mekanis film adalah....",
+    "options": [
+      "Semakin homogen dispersi nanofiller, semakin baik transfer tegangan dalam matriks polimer",
+      "Dispersi nanofiller tidak memengaruhi sifat mekanis",
+      "Aglomerasi nanofiller meningkatkan kekuatan tarik secara signifikan",
+      "Nanofiller hanya memengaruhi warna film"
+    ],
+    "answer": "Semakin homogen dispersi nanofiller, semakin baik transfer tegangan dalam matriks polimer"
+  },
+  {
+    "question": "Sebuah film kemasan digunakan untuk produk yang sangat sensitif terhadap oksidasi. Karakteristik film yang paling penting adalah....",
+    "options": [
+      "Memiliki permeabilitas oksigen yang tinggi",
+      "Memiliki sifat barrier oksigen yang sangat baik",
+      "Memiliki warna transparan",
+      "Memiliki densitas rendah"
+    ],
+    "answer": "Memiliki sifat barrier oksigen yang sangat baik"
+  },
+  {
+    "question": "Penambahan nanofiller yang berhasil terdispersi secara merata akan memberikan kombinasi sifat yang paling diharapkan pada film kemasan yaitu....",
+    "options": [
+      "Barrier rendah dan kekuatan tarik rendah",
+      "Barrier tinggi serta sifat mekanis yang lebih baik",
+      "Permeabilitas gas meningkat dan film lebih rapuh",
+      "Film lebih mudah larut dan lebih elastis tanpa peningkatan kekuatan"
+    ],
+    "answer": "Barrier tinggi serta sifat mekanis yang lebih baik"
+  },
+  {
+    "question": "Perbedaan utama antara edible coating dan nanocoating adalah....",
+    "options": [
+      "Edible coating tidak dapat dimakan, sedangkan nanocoating dapat dimakan",
+      "Nanocoating dibuat menggunakan pendekatan nanoteknologi sehingga lapisan memiliki dimensi nano",
+      "Edible coating hanya digunakan pada buah, sedangkan nanocoating hanya pada daging",
+      "Nanocoating selalu mengandung logam berat"
+    ],
+    "answer": "Nanocoating dibuat menggunakan pendekatan nanoteknologi sehingga lapisan memiliki dimensi nano"
+  },
+  {
+    "question": "Salah satu keuntungan utama nanocoating pada kemasan pangan adalah....",
+    "options": [
+      "Meningkatkan kadar air produk",
+      "Menggunakan bahan alami sehingga lebih aman bagi tubuh dan lingkungan",
+      "Mempercepat proses respirasi buah",
+      "Meningkatkan permeabilitas oksigen"
+    ],
+    "answer": "Menggunakan bahan alami sehingga lebih aman bagi tubuh dan lingkungan"
+  },
+  {
+    "question": "Nanocoating pada umumnya memiliki ketebalan lapisan kurang dari....",
+    "options": [
+      "1 µm",
+      "100 nm",
+      "1 mm",
+      "10 µm"
+    ],
+    "answer": "100 nm"
+  },
+  {
+    "question": "Fungsi utama nanocoating pada produk pangan adalah....",
+    "options": [
+      "Menambah kandungan protein produk",
+      "Memberikan lapisan pelindung yang dapat memperpanjang umur simpan",
+      "Mengubah warna alami produk",
+      "Meningkatkan kadar air produk secara permanen"
+    ],
+    "answer": "Memberikan lapisan pelindung yang dapat memperpanjang umur simpan"
+  },
+  {
+    "question": "Suatu buah potong memiliki umur simpan yang sangat pendek akibat pertumbuhan mikroorganisme. Teknologi yang paling tepat diterapkan adalah....",
+    "options": [
+      "Nanocoating dengan agen antimikroba",
+      "Peningkatan ketebalan plastik konvensional",
+      "Pengemasan tanpa lapisan pelindung",
+      "Penambahan pewarna sintetis"
+    ],
+    "answer": "Nanocoating dengan agen antimikroba"
+  },
+  {
+    "question": "Active packaging berbeda dengan kemasan konvensional karena....",
+    "options": [
+      "Hanya berfungsi sebagai wadah",
+      "Mampu berinteraksi dengan produk atau lingkungan untuk mempertahankan kualitas pangan",
+      "Selalu menggunakan plastik berbasis minyak bumi",
+      "Tidak memiliki fungsi selain estetika"
+    ],
+    "answer": "Mampu berinteraksi dengan produk atau lingkungan untuk mempertahankan kualitas pangan"
+  },
+  {
+    "question": "Contoh fungsi aktif yang dapat dimiliki oleh kemasan berbasis nanoteknologi adalah....",
+    "options": [
+      "Antimikroba dan antioksidan",
+      "Meningkatkan kadar gula produk",
+      "Menambah kandungan vitamin secara otomatis",
+      "Menghasilkan aroma buatan"
+    ],
+    "answer": "Antimikroba dan antioksidan"
+  },
+  {
+    "question": "Freshness indicator pada kemasan cerdas berfungsi untuk....",
+    "options": [
+      "Meningkatkan kekuatan tarik kemasan",
+      "Memberikan informasi mengenai kondisi kesegaran produk selama penyimpanan",
+      "Mengurangi ketebalan film kemasan",
+      "Menghasilkan oksigen di dalam kemasan"
+    ],
+    "answer": "Memberikan informasi mengenai kondisi kesegaran produk selama penyimpanan"
+  },
+  {
+    "question": "Kemasan yang mampu mendeteksi perubahan kualitas pangan melalui perubahan warna termasuk kategori....",
+    "options": [
+      "Passive packaging",
+      "Intelligent packaging",
+      "Bulk packaging",
+      "Secondary packaging"
+    ],
+    "answer": "Intelligent packaging"
+  },
+  {
+    "question": "Suatu kemasan berubah warna ketika ikan mulai mengalami pembusukan akibat terbentuknya senyawa volatil. Fungsi kemasan tersebut merupakan contoh....",
+    "options": [
+      "Barrier packaging",
+      "Freshness indicator pada intelligent packaging",
+      "Melt compounding",
+      "Solution technique"
+    ],
+    "answer": "Freshness indicator pada intelligent packaging"
+  },
+  {
+    "question": "Pendekatan sintesis nanopartikel yang dimulai dari material berukuran besar kemudian diperkecil hingga skala nano disebut....",
+    "options": [
+      "Bottom-up synthesis",
+      "Top-down synthesis",
+      "Green synthesis",
+      "Self-assembly"
+    ],
+    "answer": "Top-down synthesis"
+  },
+  {
+    "question": "Pendekatan sintesis nanopartikel yang membangun material dari atom, ion, atau molekul hingga membentuk nanopartikel disebut....",
+    "options": [
+      "Mechanical milling",
+      "Top-down synthesis",
+      "Bottom-up synthesis",
+      "Extrusion"
+    ],
+    "answer": "Bottom-up synthesis"
+  },
+  {
+    "question": "Keunggulan utama metode bottom-up dibandingkan top-down adalah....",
+    "options": [
+      "Menghasilkan distribusi ukuran partikel yang lebih seragam",
+      "Selalu lebih murah dalam skala industri",
+      "Tidak memerlukan reaksi kimia",
+      "Tidak menghasilkan nanopartikel"
+    ],
+    "answer": "Menghasilkan distribusi ukuran partikel yang lebih seragam"
+  },
+  {
+    "question": "Dalam sintesis nanopartikel secara kimia, fungsi utama reducing agent adalah....",
+    "options": [
+      "Menstabilkan nanopartikel setelah terbentuk",
+      "Mereduksi ion logam menjadi atom sehingga nanopartikel dapat terbentuk",
+      "Menghilangkan pelarut",
+      "Meningkatkan ukuran partikel"
+    ],
+    "answer": "Mereduksi ion logam menjadi atom sehingga nanopartikel dapat terbentuk"
+  },
+  {
+    "question": "Peran utama capping agent dalam sintesis nanopartikel adalah....",
+    "options": [
+      "Mengoksidasi nanopartikel",
+      "Mencegah aglomerasi dan menstabilkan nanopartikel",
+      "Mempercepat penguapan pelarut",
+      "Mengubah nanopartikel menjadi mikropartikel"
+    ],
+    "answer": "Mencegah aglomerasi dan menstabilkan nanopartikel"
+  },
+  {
+    "question": "Green synthesis nanopartikel lebih banyak dikembangkan karena....",
+    "options": [
+      "Menggunakan bahan yang lebih ramah lingkungan dan mengurangi penggunaan bahan kimia berbahaya",
+      "Selalu menghasilkan nanopartikel logam murni",
+      "Tidak memerlukan proses sintesis",
+      "Menghasilkan ukuran partikel terbesar"
+    ],
+    "answer": "Menggunakan bahan yang lebih ramah lingkungan dan mengurangi penggunaan bahan kimia berbahaya"
+  },
+  {
+    "question": "Ekstrak tumbuhan pada green synthesis umumnya dapat berfungsi sebagai....",
+    "options": [
+      "Reducing agent dan capping agent",
+      "Pelarut organik saja",
+      "Katalis logam saja",
+      "Bahan pengawet sintetis"
+    ],
+    "answer": "Reducing agent dan capping agent"
+  },
+  {
+    "question": "Nanomaterial yang paling dikenal karena aktivitas antimikrobanya sehingga banyak digunakan pada active food packaging adalah....",
+    "options": [
+      "Silver nanoparticles (AgNPs)",
+      "Silika",
+      "Montmorillonite",
+      "Selulosa mikrokristalin"
+    ],
+    "answer": "Silver nanoparticles (AgNPs)"
+  },
+  {
+    "question": "Apabila tujuan utama pengembangan kemasan adalah meningkatkan sifat barrier terhadap gas tanpa memberikan efek antimikroba secara langsung, nanomaterial yang paling sesuai adalah....",
+    "options": [
+      "Montmorillonite nanoclay",
+      "Silver nanoparticles",
+      "Emas nanopartikel",
+      "Quantum dots"
+    ],
+    "answer": "Montmorillonite nanoclay"
+  },
+  {
+    "question": "Seorang peneliti ingin mengembangkan kemasan aktif untuk menghambat pertumbuhan bakteri pada produk pangan sekaligus tetap mempertahankan sifat mekanik film. Kombinasi yang paling tepat adalah....",
+    "options": [
+      "Polimer + AgNPs sebagai agen antimikroba",
+      "Polimer tanpa nanomaterial",
+      "Polimer + pewarna sintetis",
+      "Polimer + gula"
+    ],
+    "answer": "Polimer + AgNPs sebagai agen antimikroba"
+  }
+]
